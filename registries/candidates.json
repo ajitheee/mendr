@@ -1186,5 +1186,404 @@
     "candidateId": "google:gemini-2-5-computer-use-preview-10-2025",
     "proposedBy": "discovery",
     "proposedAt": "2026-10-05T03:51:08.122Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-5",
+    "replacement": "gpt-6.2-sol",
+    "status": "deprecated",
+    "shutdownDate": "2026-12-11",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026; the model cell lists 2 ids (gpt-5, gpt-5-2025-08-07), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-5",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-5-mini",
+    "replacement": "gpt-6.1-terra",
+    "status": "deprecated",
+    "shutdownDate": "2026-12-11",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Dec 11, 2026 | gpt-5-mini , gpt-5-mini-2025-08-07 | Deprecated | gpt-6.1-terra | Jun 11, 2026; the model cell lists 2 ids (gpt-5-mini, gpt-5-mini-2025-08-07), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Dec 11, 2026 | gpt-5-mini , gpt-5-mini-2025-08-07 | Deprecated | gpt-6.1-terra | Jun 11, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-5-mini",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-5-nano",
+    "replacement": "gpt-6-luna",
+    "status": "deprecated",
+    "shutdownDate": "2026-12-11",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Dec 11, 2026 | gpt-5-nano , gpt-5-nano-2025-08-07 | Deprecated | gpt-6-luna | Jun 11, 2026; the model cell lists 2 ids (gpt-5-nano, gpt-5-nano-2025-08-07), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Dec 11, 2026 | gpt-5-nano , gpt-5-nano-2025-08-07 | Deprecated | gpt-6-luna | Jun 11, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-5-nano",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-5-pro",
+    "replacement": "gpt-6.2-sol",
+    "status": "deprecated",
+    "shutdownDate": "2026-12-11",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Dec 11, 2026 | gpt-5-pro , gpt-5-pro-2025-10-06 | Deprecated | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026; the model cell lists 2 ids (gpt-5-pro, gpt-5-pro-2025-10-06), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Dec 11, 2026 | gpt-5-pro , gpt-5-pro-2025-10-06 | Deprecated | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-5-pro",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "o3",
+    "replacement": "gpt-6.2-sol",
+    "status": "deprecated",
+    "shutdownDate": "2026-12-11",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Dec 11, 2026 | o3 , o3-2025-04-16 | Deprecated | gpt-6.2-sol | Jun 11, 2026; the model cell lists 2 ids (o3, o3-2025-04-16), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Dec 11, 2026 | o3 , o3-2025-04-16 | Deprecated | gpt-6.2-sol | Jun 11, 2026"
+      }
+    ],
+    "candidateId": "openai:o3",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "o3-pro",
+    "replacement": "gpt-6.2-sol",
+    "status": "deprecated",
+    "shutdownDate": "2026-12-11",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Dec 11, 2026 | o3-pro , o3-pro-2025-06-10 | Deprecated | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026; the model cell lists 2 ids (o3-pro, o3-pro-2025-06-10), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Dec 11, 2026 | o3-pro , o3-pro-2025-06-10 | Deprecated | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026"
+      }
+    ],
+    "candidateId": "openai:o3-pro",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-4o-mini-tts",
+    "replacement": "gpt-realtime-2.1-mini",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-06",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jan 6, 2027 | gpt-4o-mini-tts , gpt-4o-mini-tts-2025-03-20 , gpt-4o-mini-tts-2025-12-15 | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026; the model cell lists 3 ids (gpt-4o-mini-tts, gpt-4o-mini-tts-2025-03-20, gpt-4o-mini-tts-2025-12-15), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jan 6, 2027 | gpt-4o-mini-tts , gpt-4o-mini-tts-2025-03-20 , gpt-4o-mini-tts-2025-12-15 | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-4o-mini-tts",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-4o",
+    "replacement": "gpt-6-luna",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-14",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jan 14, 2027 | GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 ) | Deprecated | gpt-6-luna | Oct 14, 2026; the model cell lists 3 ids (gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jan 14, 2027 | GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 ) | Deprecated | gpt-6-luna | Oct 14, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-4o",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-4o-2024-08-06",
+    "replacement": "gpt-6-luna",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-14",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jan 14, 2027 | GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 ) | Deprecated | gpt-6-luna | Oct 14, 2026; the model cell lists 3 ids (gpt-4o-2024-08-06, gpt-4o, gpt-4o-2024-11-20), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jan 14, 2027 | GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 ) | Deprecated | gpt-6-luna | Oct 14, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-4o-2024-08-06",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-4o-2024-11-20",
+    "replacement": "gpt-6-luna",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-14",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jan 14, 2027 | GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 ) | Deprecated | gpt-6-luna | Oct 14, 2026; the model cell lists 3 ids (gpt-4o-2024-11-20, gpt-4o, gpt-4o-2024-08-06), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jan 14, 2027 | GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 ) | Deprecated | gpt-6-luna | Oct 14, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-4o-2024-11-20",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-4.1",
+    "replacement": "gpt-6-luna",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-14",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jan 14, 2027 | GPT-4.1 ( gpt-4.1-2025-04-14 ) | Deprecated | gpt-6-luna | Oct 14, 2026; the model cell lists 2 ids (gpt-4.1, gpt-4.1-2025-04-14), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jan 14, 2027 | GPT-4.1 ( gpt-4.1-2025-04-14 ) | Deprecated | gpt-6-luna | Oct 14, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-4-1",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-4.1-2025-04-14",
+    "replacement": "gpt-6-luna",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-14",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jan 14, 2027 | GPT-4.1 ( gpt-4.1-2025-04-14 ) | Deprecated | gpt-6-luna | Oct 14, 2026; the model cell lists 2 ids (gpt-4.1-2025-04-14, gpt-4.1), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jan 14, 2027 | GPT-4.1 ( gpt-4.1-2025-04-14 ) | Deprecated | gpt-6-luna | Oct 14, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-4-1-2025-04-14",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-realtime-2025-08-28",
+    "replacement": "gpt-realtime-2.1",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-20",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jan 20, 2027 | gpt-realtime , gpt-realtime-2025-08-28 | Deprecated | gpt-realtime-2.1 | Jul 20, 2026; the model cell lists 2 ids (gpt-realtime-2025-08-28, gpt-realtime), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jan 20, 2027 | gpt-realtime , gpt-realtime-2025-08-28 | Deprecated | gpt-realtime-2.1 | Jul 20, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-realtime-2025-08-28",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-audio-2025-08-28",
+    "replacement": "gpt-audio-1.5",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-20",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jan 20, 2027 | gpt-audio , gpt-audio-2025-08-28 | Deprecated | gpt-audio-1.5 | Jul 20, 2026; the model cell lists 2 ids (gpt-audio-2025-08-28, gpt-audio), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jan 20, 2027 | gpt-audio , gpt-audio-2025-08-28 | Deprecated | gpt-audio-1.5 | Jul 20, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-audio-2025-08-28",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-realtime-mini-2025-12-15",
+    "replacement": "gpt-realtime-2.1-mini",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-20",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jan 20, 2027 | gpt-realtime-mini , gpt-realtime-mini-2025-12-15 | Deprecated | gpt-realtime-2.1-mini | Jul 20, 2026; the model cell lists 2 ids (gpt-realtime-mini-2025-12-15, gpt-realtime-mini), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jan 20, 2027 | gpt-realtime-mini , gpt-realtime-mini-2025-12-15 | Deprecated | gpt-realtime-2.1-mini | Jul 20, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-realtime-mini-2025-12-15",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-audio-mini-2025-12-15",
+    "replacement": "gpt-audio-1.5",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-20",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jan 20, 2027 | gpt-audio-mini , gpt-audio-mini-2025-12-15 | Deprecated | gpt-audio-1.5 | Jul 20, 2026; the model cell lists 2 ids (gpt-audio-mini-2025-12-15, gpt-audio-mini), read as one entry per id with the row's date and replacement",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jan 20, 2027 | gpt-audio-mini , gpt-audio-mini-2025-12-15 | Deprecated | gpt-audio-1.5 | Jul 20, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-audio-mini-2025-12-15",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-realtime-2",
+    "replacement": "gpt-realtime-2.1",
+    "status": "deprecated",
+    "shutdownDate": "2027-06-01",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-realtime-2",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "openai",
+    "kind": "model_id",
+    "deprecated": "gpt-live-1",
+    "replacement": "gpt-live-1.1",
+    "status": "deprecated",
+    "shutdownDate": "2027-06-01",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+    "note": "discovered from the openai deprecation table; row read as: Jun 1, 2027 | gpt-live-1 | Deprecated | gpt-live-1.1 | Dec 1, 2026",
+    "evidence": [
+      {
+        "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
+        "contentHash": "sha256:d7b52bb401338e96e114e8f065c1a9d5180ed994a88e41c4229d1caf3e26bfa9",
+        "retrievedAt": "2026-12-02T03:57:33.675Z",
+        "excerpt": "Jun 1, 2027 | gpt-live-1 | Deprecated | gpt-live-1.1 | Dec 1, 2026"
+      }
+    ],
+    "candidateId": "openai:gpt-live-1",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
+  },
+  {
+    "provider": "anthropic",
+    "kind": "model_id",
+    "deprecated": "claude-opus-4-5-20251101",
+    "replacement": "claude-opus-5-5",
+    "status": "deprecated",
+    "shutdownDate": "2027-01-22",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "note": "discovered from the anthropic deprecation table; row read as: January 22, 2027 | claude-opus-4-5-20251101 | claude-opus-5-5",
+    "evidence": [
+      {
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "contentHash": "sha256:c1adca5fa62e74e76c3e47487bd7c2a87f68a2b461c6ae173db6869bb4ae9a40",
+        "retrievedAt": "2026-12-02T03:57:33.949Z",
+        "excerpt": "January 22, 2027 | claude-opus-4-5-20251101 | claude-opus-5-5"
+      }
+    ],
+    "candidateId": "anthropic:claude-opus-4-5-20251101",
+    "proposedBy": "discovery",
+    "proposedAt": "2026-12-02T03:57:33.476Z"
   }
 ]
